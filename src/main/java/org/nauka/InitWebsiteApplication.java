@@ -1,7 +1,8 @@
-package org.nauka.init_website;
+package org.nauka;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration;
 
 @SpringBootApplication
 public class InitWebsiteApplication {
