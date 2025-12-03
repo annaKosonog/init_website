@@ -1,4 +1,4 @@
-package org.nauka.init_website;
+package org.nauka;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
